@@ -1,0 +1,1 @@
+{"description":"The last words of a phone battery at 1% — one line, spoken before the screen goes black.","license":"MIT","main":"main.ts","name":"last-words-at-one-percent","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
